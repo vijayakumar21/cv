@@ -8,15 +8,20 @@
     <h2>Books Global Bot Testing </h2>
     <script>
        window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){
-       $zoho.salesiq.visitor.info({ "Edition": "in",
-                                    "Product": "books",
-                                    "skipNudge": "true",
-                                    "skipSuggestedQuestions": "true",
-                                    "skipClarificationQuestions": "true"
-                                  });
-       $zoho.salesiq.floatwindow.visible("show");
-      }}
-    </script>
+       <script>
+    window.$zoho = window.$zoho || {};
+    $zoho.salesiq = $zoho.salesiq || {};
+    $zoho.salesiq.ready = function () {
+      $zoho.salesiq.visitor.info({
+        "agentName": "books-in",
+        "serviceName": "books",
+        "Edition": "India-0",
+        "canShowLiveChatSupport": "false",
+        "paymentsUrl": "https://store.zoho.com/html/store/index.html#subscription",
+        "Source": "Virtual Assistant"
+      });
+    };
+  </script>
    <script>window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){}}</script><script id="zsiqscript" src="https://salesiq.zohopublic.in/widget?wc=siqc6d3b259052e983513e255b0f253618158f4b3b5089a6ebbef577fc1b78a7992235a959537bf356955c95062ba5b016b" defer></script>
   </body>
 </html>
