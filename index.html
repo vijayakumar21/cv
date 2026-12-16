@@ -18,17 +18,14 @@
   <p class="note">Internal test page for Books Bot</p>
 
 <script>
-    window.$zoho = window.$zoho || {};
-    $zoho.salesiq = $zoho.salesiq || {};
-    $zoho.salesiq.ready = function () {
-      $zoho.salesiq.visitor.info({
-    "serviceName": "inventory",
-    "Edition": "in",
-    "agentName": "inventory-in",
-    "liveSupport": "true",
-    "isPaidUser": "true"
-  });
-  </script>
-<script>window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){}}</script><script id="zsiqscript" src="https://salesiq.zohopublic.in/widget?wc=siq15305955d27eb24988090bee46f950369eaac238520ce7061f33bcaff547f15e7af5c389ff291249ab5f4a71ca6bfa4b" defer></script>
-</body>
+       window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){
+       $zoho.salesiq.visitor.info({ "Edition": "in",
+                                    "Product": "books",
+                                    "skipNudge": "true",
+                                    "skipSuggestedQuestions": "true",
+                                    "skipClarificationQuestions": "true"
+                                  });
+      }}
+    </script>
+   <script>window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){}}</script><script id="zsiqscript" src="https://salesiq.zohopublic.in/widget?wc=siqc6d3b259052e983513e255b0f2536181ed792bf0d973cfc7e40d0f438ff3c8ce" defer></script>
 </html>
